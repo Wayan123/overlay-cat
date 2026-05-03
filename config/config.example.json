@@ -1,0 +1,60 @@
+{
+  "app": {
+    "start_hidden": true,
+    "log_level": "INFO",
+    "config_poll_ms": 1500,
+    "interval_sequence": {
+      "enabled": true,
+      "repeat_forever": true,
+      "repeat_count": 3,
+      "burst_count": 3,
+      "randomize_burst": true,
+      "visible_seconds": 60,
+      "interval_seconds": 180,
+      "repeat_gap_seconds": 120,
+      "start_delay_seconds": 1,
+      "cancel_on_manual_close": false
+    }
+  },
+  "schedule": {
+    "enabled": true,
+    "times": ["12:00", "15:00", "18:00"],
+    "display_duration_seconds": 60,
+    "trigger_window_seconds": 60,
+    "cooldown_seconds": 60
+  },
+  "media": {
+    "quality": "1080",
+    "sources_by_quality": {
+      "720": ["assets/processed/sample_cat_alpha/manifest.json"],
+      "1080": ["assets/processed/sample_cat_alpha/manifest.json"],
+      "2k": ["assets/processed/sample_cat_alpha/manifest.json"]
+    },
+    "sources": ["assets/processed/sample_cat_alpha/manifest.json"],
+    "source": "assets/processed/sample_cat_alpha/manifest.json",
+    "fallback_video": "assets/videos/cat.mp4",
+    "loop": true,
+    "preload_frames": false,
+    "frame_cache_size": 12,
+    "target_fps": 24
+  },
+  "overlay": {
+    "backend": "auto",
+    "width": 960,
+    "size_scale": 1.0,
+    "monitor_index": 0,
+    "anchor": "bottom_right",
+    "margin_x": 48,
+    "margin_y": 48,
+    "always_on_top": true,
+    "click_through": false,
+    "use_shape_mask": true,
+    "crop_padding": 12,
+    "transparent_color": "#ff00ff",
+    "frame_alpha_threshold": 8
+  },
+  "background_removal": {
+    "enabled": true,
+    "preferred": "white"
+  }
+}

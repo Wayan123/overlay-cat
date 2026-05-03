@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# Virtual environments and local environment
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+env/
+
+# Local agent/editor state
+.codex
+.agents/
+.idea/
+.vscode/
+
+# Runtime files
+logs/
+config/config.json
+config/*.invalid.json
+config/.config.*.json
+
+# Raw/local media. Keep generated sample assets small and versioned.
+*.mp4
+*.mov
+*.webm
+*.gif
+*.avi
+*.mkv
+/*.png
+assets/local/
+assets/videos/*
+!assets/videos/.gitkeep
+
+# Generated processed frame sequences are local by default.
+assets/processed/*
+!assets/processed/README.md
+!assets/processed/sample_cat_alpha/
+!assets/processed/sample_cat_alpha/**
